@@ -402,26 +402,7 @@ results = sorted(edits, key=lambda x: x.escape_resistance)
 - **Hardware:** Crick-1 pair-tensor-native architecture, extended with filoviral accelerators
 - **Mission:** Operationalize 70 years of filovirus biology in silicon to discover therapeutics
 
----
 
-## Statement
 
-**The data was sequenced. The editing site was mapped. The persistence was traced. The condensate was partitioned. The therapeutic was designed. The cure was extracted.**
 
-**CRICKING-EBOLA is the central dogma of filovirus biology in silicon.**
 
-**Crick-1 is its substrate. CRICKING-EBOLA is its first application to a concrete global-health target.**
-
-**The lineage is now complete. The filovirus RNA has met its silicon mirror.**
-
----
-
-## License
-
-This project is part of the unified CRICK framework for biological compute. For academic and therapeutic research use. 
-
----
-
-**Last updated:** May 22, 2026  
-**Status:** Active development  
-**Contact:** Filovirus Therapeutics Research Group
